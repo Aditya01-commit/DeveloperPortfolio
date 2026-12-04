@@ -1,0 +1,14 @@
+=====SYSTEM REPORT=====
+Name:Aditya | ROLL No: 2601730066 | Date: Fri Dec  4 08:13:59 PM IST 2026
+---CPU---
+CPU(s):                                  4
+Model name:                              12th Gen Intel(R) Core(TM) i5-12450HX
+Core(s) per socket:                      1
+Socket(s):                               4
+---Memory---
+Total:7.2Gi Used:1.3Gi
+--- TOP 3 PROCESSES(CPU % PID NAME)---
+ 500    4656 ps
+66.6    4658 head
+66.6    4657 sort
+Report generated successfully
